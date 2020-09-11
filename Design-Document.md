@@ -26,7 +26,7 @@ It is useful to produce an MVP at the end of the semester. The following are the
   This comes by default when a syntax recognizer is employed, but more useful error messages can be manually inserted. For the MVP, we will not be concerned with custom syntax error messages.
 - Autocompletion
 
-  A user should be able to write a PLCC file faster by typing less. When a user is typing the right side of a grammar rule, they should be presented with names of previously defined grammar rules and names of token types that have similar characters to what was typed so far. The user can then down-arrow through the possibilities, or just continue to type. 
+  A user should be able to write a PLCC file faster by typing less. When a user is typing the right side of a grammar rule, they should be presented with names of previously defined grammar rules and names of token types that have similar characters to what was typed so far. The user can then down-arrow through the possibilities, or just continue to type. Autocompletion will also be extended to the import of .i.java files based on if they exist or not.
 
   The referenceContributer and completionContributer are the necessary extensions for this functionality. A PSIElement's getReferences() method must be implemented to filter through the AST to find grammar elements that it references. After this is implemented, when a user starts to type a certain PLCC token, they will be shown other token types of that type. The BNF may need to be changed to add helper files if grammar rules are embedded in others and not easily accessible. This is called a *mixin*
 - References and name resolution
@@ -40,6 +40,8 @@ It is useful to produce an MVP at the end of the semester. The following are the
 - Custom syntax error messages
 
   It is probably not the best to show the user a not useful message on why their syntax is not recognized, so it is better to give useful error messages so users can more quickly know what they wrote wrong. This is not the easiest thing to do because there are endless ways syntax could be incorrect, but it may be useful to at least take the low hanging fruit. The only problem is people create different trees. There is not a specific plan for this, but it is simply here to be a stub
+- i.java file syntax highlighting
+  This should not be the worst thing to do since an i.java file is simply a collection of classes and/or methods that correspond with the name of the `%%%` block they are contained in. There is a way to add in the features of another bnf definition inside an already defined definition. This is possible by implementing *ILazyParseableElementType* and parsing *Chameleon* tokens (tokens from another language)
 
 - Error traceback to file
 
