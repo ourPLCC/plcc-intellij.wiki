@@ -11,9 +11,9 @@ It is useful to produce an MVP at the end of the semester. The following are the
 - Open a project (or start a new one) as a "PLCC project"
 
   This is the moduleBuilder extension point.
-  - Detect PLCC if installed. If not, it should download it in the /home/$USER directory.
+  - Detect PLCC if installed. If not, it should download it in the /home/$USER directory (for unix) and equivalent for Windows
 
-    This is able to be done using the moduleBuilder extension point. It has some convenience to check for a toolchain.
+    This is able to be done using the moduleBuilder extension point. It has some convenience to check for a toolchain (in our case, PLCC).
   - src directory will be marked as sources root 
 
     This will be achieved by loading a project template upon creation of the project using the projectTemplatesFactory extension point
@@ -27,9 +27,9 @@ It is useful to produce an MVP at the end of the semester. The following are the
 
   First, a *.flex file needs to be created to be run with [jflex](https://jflex.de/). When created and executed, it will generate Java code to return the next "token" when the function it provides is called. Tokens are defined by a user. Next, a *.bnf file needs to be created to recognize grammar elements that can consist of many tokens. When run, it will generate the syntax recognizer for a given file.
 
-  If the "parserDefinition" extension is registered in plugin..xml, The syntax recognizer runs for every file that has its extension, and runs every time the file contents is changed (caching previous states of the file so the file does not need to be recognized from scratch each time).
+  If the "parserDefinition" extension is registered in plugin.xml, The syntax recognizer runs for every file that has its extension, and runs every time the file contents is changed (caching previous states of the file so the file does not need to be recognized from scratch each time).
 
-  Now that grammar rules can be recognised, an SyntaxHighlighterBase class needs to be extended that defines which color each grammar element will be. This is done by binding each grammar element to a TextAttributesKey specifying a DefaultLanguageHighlighterColors color type.
+  Now that grammar rules can be recognized, an SyntaxHighlighterBase class needs to be extended that defines which color each grammar element will be. This is done by binding each grammar element to a TextAttributesKey specifying a DefaultLanguageHighlighterColors color type.
 - Red underline for incorrect syntax
 
   This comes by default when a syntax recognizer is employed, but more useful error messages can be manually inserted. For the MVP, we will not be concerned with custom syntax error messages.
@@ -43,13 +43,14 @@ It is useful to produce an MVP at the end of the semester. The following are the
   It may be useful to know where all usages of a defined grammar rule are in a given PLCC file, or even to trace back to where a grammar rule is defined. This will come for free after the referenceContributor extension is completed for the autocompletion feature.
 - Auto-commenting
 
-  When a user presses Ctrl+/  on any line of code in most languages built on the intellij platform, the whole line is commented out using that specific language's comment character sequence. The PLCC language supports commenting code, so this should be implemented. To do this, a simple `Commenter` class should be created with the comment character `#` as the getLineCommentPrefix() method return value.
+  When a user presses Ctrl+/ when the cursor is on any line of code in most languages built on the intellij platform, the whole line is commented out using that specific language's comment character sequence. The PLCC language supports commenting code, so this should be implemented. To do this, a simple `Commenter` class should be created with the comment character `#` as the getLineCommentPrefix() method return value.
 
 ## Stretch Goals
 - Custom syntax error messages
 
   It is probably not the best to show the user a not useful message on why their syntax is not recognized, so it is better to give useful error messages so users can more quickly know what they wrote wrong. This is not the easiest thing to do because there are endless ways syntax could be incorrect, but it may be useful to at least take the low hanging fruit. The only problem is people create different trees. There is not a specific plan for this, but it is simply here to be a stub
 - i.java file syntax highlighting
+
   This should not be the worst thing to do since an i.java file is simply a collection of classes and/or methods that correspond with the name of the `%%%` block they are contained in. There is a way to add in the features of another bnf definition inside an already defined definition. This is possible by implementing *ILazyParseableElementType* and parsing *Chameleon* tokens (tokens from another language)
 
 - Error traceback to file
