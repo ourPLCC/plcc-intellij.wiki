@@ -9,10 +9,19 @@ It would have been useful to do some user research to pick out the areas of most
 It is useful to produce an MVP at the end of the semester. The following are the features planning to be in the MVP. Additionally if I get time, or this project gains popularity, some stretch goals are defined as well.
 ## MVP
 - Open a project (or start a new one) as a "PLCC project"
-  - src directory will be marked as sources root
-  - A run configuration template exists for running PLCC with `scan`, `rep`, and `rep-t` 
+
+  This is the moduleBuilder extension point.
+  - Detect PLCC if installed. If not, it should download it in the /home/$USER directory.
+
+    This is able to be done using the moduleBuilder extension point. It has some convenience to check for a toolchain.
+  - src directory will be marked as sources root 
+
+    This will be achieved by loading a project template upon creation of the project using the projectTemplatesFactory extension point
+  - A run configuration template exists for running PLCC with `scan`, `rep`, and `rep-t`
+
+    This is done through the configurationType extension One can create a form with text boxes for the user to interact with.
   - able to recognize \*.plcc and \*.i.java
-    
+
     For each file type, a *fileType* extension needs to be added to the plugin.xml with a class that extends LanguageFileType
 - Syntax highlighting for PLCC
 
