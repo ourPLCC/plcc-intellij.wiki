@@ -1,2 +1,3 @@
 - [Create new PLCC project](https://github.com/ourPLCC/plcc-intellij/wiki/New-PLCC-Project)
 - [New .plcc file syntax highlighting](https://github.com/ourPLCC/plcc-intellij/wiki/New-PLCC-file-and-Syntax-Highlighting)
+- Line Commenting Shortcut
