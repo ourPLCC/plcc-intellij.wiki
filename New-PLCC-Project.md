@@ -1,5 +1,5 @@
 ## Procedure
-### 1. Install the plugin from the JetBrains Plugin Marketplace within the IDE (this is not currently done, but can be done easily)
+### 1. Install the plugin from the JetBrains Plugin Marketplace within the IDE (this is not currently done, but can be done easily. Right now, follow the instructions to install and run in the README [here](https://github.com/ourPLCC/plcc-intellij/blob/master/README.md))
   1. File > Settings > select 'Plugins' in the left panel
   1. In the 'Marketplace' tab, search for 'PLCC'
   1. Click the button 'Install' when the 'PLCC' entry is selected
