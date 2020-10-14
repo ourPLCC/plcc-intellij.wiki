@@ -2,6 +2,7 @@
 - [Create new PLCC project](https://github.com/ourPLCC/plcc-intellij/wiki/New-PLCC-Project)
 - [New .plcc file syntax highlighting](https://github.com/ourPLCC/plcc-intellij/wiki/New-PLCC-file-and-Syntax-Highlighting)
 - [Line Commenting Shortcut](https://github.com/ourPLCC/plcc-intellij/wiki/Line-Commenting-Shortcut)
+- New File shortcut (right click directory -> New -> PLCC File)
 ## Planned
 - [New PLCC run configuration, integrated run tool](https://github.com/ourPLCC/plcc-intellij/wiki/PLCC-Run-Configuration)
 - [Autocompletion for grammar rule and token type usages](https://github.com/ourPLCC/plcc-intellij/wiki/Autocompletion-for-Grammar-Rules-and-Token-Types)
