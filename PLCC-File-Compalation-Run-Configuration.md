@@ -11,3 +11,5 @@
 - See that the run configuration drop-down now has information about the new PLCC run configuration you created
 - Click the green run button to the right of the run configuration drop-down
 - See that the run bar expands at the bottom of the screen and shows output of the PLCC tool run on the selected .plcc file
+
+If PLCC ran successfully, you should see Java code in the src/Java directory. You should now be able to create a Java run configuration and run either Rep, Scan or Trace.
