@@ -3,7 +3,9 @@
  - An empty .plcc file is open
 
 ## Procedure
- - Insert the following text
+
+### Valid Syntax
+1. Insert the following text
 ```
 # a new language
 DO '\|'
@@ -16,4 +18,17 @@ SPACE '\s'
 <char>:Dot ::= DOT
 
 ```
- - The syntax will be highlighted
+2. The syntax will be highlighted
+
+### Invalid Syntax
+1. Insert the following text
+```
+# a new language
+DO '\|'
+%
+<thing/> ::= DO
+
+```
+
+2. The syntax will be highlighted but there will be a red underline under the erroneous forward slash.
+If you hover the cursor over it, it will give you a possibly helpful error message about what type of token(s) was expected, and what token was received.
