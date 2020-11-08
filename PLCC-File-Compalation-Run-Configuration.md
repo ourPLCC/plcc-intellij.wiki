@@ -14,3 +14,5 @@
 - See that the run bar expands at the bottom of the screen and shows output of the PLCC tool run on the selected .plcc file
 
 If PLCC ran successfully, you should see Java code in the plcc/Java directory. You should now be able to create a Java run configuration and run either the Rep, Scan or Trace Java files as a main program.
+
+[[images/run_config.png]]
