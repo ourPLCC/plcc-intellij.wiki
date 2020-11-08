@@ -1,8 +1,8 @@
 ## Prerequisites
  - A PLCC project is open
+ - An empty .plcc file is open
 
 ## Procedure
- - On the left file tree view panel, on the src directory, right click **New > File** and name it a name ending with .plcc
  - Insert the following text
 ```
 # a new language
