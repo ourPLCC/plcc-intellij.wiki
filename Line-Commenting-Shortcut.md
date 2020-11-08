@@ -2,7 +2,7 @@
 The programming community has converged around one common keyboard shortcut to comment out code in IDEs no matter what language is being developed. It is Ctrl + /
 
 ## Prerequisites
- - A PLCC Intellij project is opened with at least one PLCC project in the src directory
+ - A PLCC Intellij project is opened with at least one PLCC file in the src directory
 
 ## Procedure
  1. Open a .plcc file in the IDE
