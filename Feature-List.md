@@ -4,7 +4,7 @@
 - [New .ijava File Shortcut (right click directory -> New -> IJava File)](https://github.com/ourPLCC/plcc-intellij/wiki/New-IJava-File-Shortcut)
 - [.plcc file syntax highlighting](https://github.com/ourPLCC/plcc-intellij/wiki/New-PLCC-file-and-Syntax-Highlighting)
 - [.ijava file syntax recognising](https://github.com/ourPLCC/plcc-intellij/wiki/IJava-File-Syntax-Recognising)
-- [Line Commenting Shortcut](https://github.com/ourPLCC/plcc-intellij/wiki/Line-Commenting-Shortcut)
+- [.plcc file line commenting shortcut](https://github.com/ourPLCC/plcc-intellij/wiki/Line-Commenting-Shortcut)
 - [New PLCC run configuration, integrated run tool](https://github.com/ourPLCC/plcc-intellij/wiki/PLCC-File-Compalation-Run-Configuration)
 ## Planned
 - [Autocompletion for grammar rule and token type usages](https://github.com/ourPLCC/plcc-intellij/wiki/Autocompletion-for-Grammar-Rules-and-Token-Types)
