@@ -9,4 +9,4 @@ A project is open
 1. Specify the name of your plcc file. You do not have to specify the file extension, it will add that automatically.
 1. Verify the a new file with the name you gave it appended with ```.plcc``` is created in the previously selected directory and it is opened in the editor.
 
-[[new_plcc_file.png]]
+[[images/new_plcc_file.png]]
