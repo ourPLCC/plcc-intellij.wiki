@@ -1,6 +1,6 @@
 ## Implemented
 - [Create new PLCC project](https://github.com/ourPLCC/plcc-intellij/wiki/New-PLCC-Project)
-- [New File shortcut (right click directory -> New -> PLCC File)](https://github.com/ourPLCC/plcc-intellij/wiki/New-PLCC-File-Shortcut)
+- [New .plcc File shortcut (right click directory -> New -> PLCC File)](https://github.com/ourPLCC/plcc-intellij/wiki/New-PLCC-File-Shortcut)
 - [New .plcc file syntax highlighting](https://github.com/ourPLCC/plcc-intellij/wiki/New-PLCC-file-and-Syntax-Highlighting)
 - [Line Commenting Shortcut](https://github.com/ourPLCC/plcc-intellij/wiki/Line-Commenting-Shortcut)
 - [New PLCC run configuration, integrated run tool](https://github.com/ourPLCC/plcc-intellij/wiki/PLCC-File-Compalation-Run-Configuration)
