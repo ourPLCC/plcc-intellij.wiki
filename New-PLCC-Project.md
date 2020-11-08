@@ -1,10 +1,6 @@
 ## Procedure
-### 1. Install the plugin from the JetBrains Plugin Marketplace within the IDE
-  1. File > Settings > select 'Plugins' in the left panel
-  1. In the 'Marketplace' tab, search for 'PLCC'
-  1. Click the button 'Install' when the 'PLCC' entry is selected
 
-### 2. Create a New Project
+### 1. Create a New Project
 1. Project Type Selection Screen
    - If on the home screen, select 'New Project'
    - If in a project already, select: File > New > Project
@@ -19,4 +15,6 @@
 1. Select a directory and name for the project
 1. Click *Next*
 1. On the files tree view on the left, you should see a ```plcc``` directory. This is where you put your .plcc file
+
+[[images/proj_config.png]]
 
