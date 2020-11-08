@@ -6,11 +6,13 @@
  - Insert the following text
 ```
 # a new language
+# a new language
 DO '\|'
-DOT '.'
+DOT '\.'
 SPACE '\s'
 %
-<lang> **= <char> +SPACE
+<program> ::= <randomString>
+<randomString> **= <char> +SPACE
 <char>:Do ::= DO
 <char>:Dot ::= DOT
 
