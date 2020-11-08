@@ -6,7 +6,6 @@
  - Insert the following text
 ```
 # a new language
-# a new language
 DO '\|'
 DOT '\.'
 SPACE '\s'
