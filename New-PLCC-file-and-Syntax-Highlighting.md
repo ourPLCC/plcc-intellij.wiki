@@ -1,5 +1,5 @@
 ## Prerequisites
- - A PLCC project is created/imported/opened
+ - A PLCC project is open
 
 ## Procedure
  - On the left file tree view panel, on the src directory, right click **New > File** and name it a name ending with .plcc
