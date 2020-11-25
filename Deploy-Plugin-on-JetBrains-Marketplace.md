@@ -10,3 +10,5 @@ When you are ready to build, make sure you have generated the the parser code an
 The jar will be in ```build/libs/plcc-MAJOR.MINOR.PATCH.jar``` with the version being the one you specified in the build.gradle.kts.
 
 Now go to the JetBrains Plugin Marketplace and login as me (Mark Nash, email me for the credentials if no one else has them). Then you can access the PLCC plugin admin page. At the top right, there will be a *Upload Update* button. Click that, add the jar file just built, and specify the channel (stable). In the next 1 or 2 business days, the plugin will be approved and everyone with the plugin downloaded on their IDE will get a notification to download the update.
+
+Either before or after it is uploaded, make sure you tag the release on github with the version. To do this make a commit with just build.gradle.kts, and push it with a message that has the version number in it. Then do a ```git tag MAJOR.MINOR.PATCH```, then ```git tag -u push``` to push it to GitHub. 
