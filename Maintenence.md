@@ -1,0 +1,1 @@
+Read how to deploy a new version on the Jetbrains Marketplace [here](https://github.com/ourPLCC/plcc-intellij/wiki/Deploy-Plugin-on-JetBrains-Marketplace).
