@@ -3,7 +3,7 @@ The plugin is called **PLCC**.
 
 If the plugin does not show up for you when searching within the IDE, it probably is that either your IDE is not up to date enough or your IDE is too new. Check the `<idea-version since-build="">` value in plugin.xml.
 
-Only one file needs to be changed to differentiate a build. This is the build.gradle.kts. There is a task specified in there that patches the plugin.xml when being built. There should be a *changeNotes* function call which takes in a Kotlin string of the change notes that will be displayed when deployed. Change this to make it show the desired text. Also, increment the value in the *version* function call to the desired version. Remember to stick to [semver](https://semver.org/). Also, dont forget to also change the version value at the top of the file to the same number.
+Only one file needs to be changed to differentiate a build. This is the build.gradle.kts. There is a task specified in there that patches the plugin.xml when being built. There should be a *changeNotes* function call which takes in a Kotlin string of the change notes that will be displayed when deployed. Change this to make it show the desired text. Also, increment the value in the *version* field at the top of the file to the desired version. The `version(version)` call puts that version in the plugin.xml at build time. Remember to stick to [semver](https://semver.org/).
 
 When you are ready to build, make sure you have generated the the parser code and the tokenizer code from the files specified in the README file of this directory. Now you can run the Gradle :jar task. This should build successfully.
 
