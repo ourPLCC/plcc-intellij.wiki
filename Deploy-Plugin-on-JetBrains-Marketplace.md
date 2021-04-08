@@ -1,7 +1,7 @@
 If you did not already know, this plugin is accessible on the JetBrains Plugin Marketplace, which allows plugins to be downloaded from within the IDE (I think any JetBrains IDE for that matter).
 The plugin is called **PLCC**.
 
-If the plugin does not show up for you when searching within the IDE, it probably is that either your IDE is not up to date enough or your IDE is too new. Check the build.gradle.kts for the Intellij version compatability.
+If the plugin does not show up for you when searching within the IDE, it probably is that either your IDE is not up to date enough or your IDE is too new. Check the `<idea-version since-build="">` value in plugin.xml.
 
 Only one file needs to be changed to differentiate a build. This is the build.gradle.kts. There is a task specified in there that patches the plugin.xml when being built. There should be a *changeNotes* function call which takes in a Kotlin string of the change notes that will be displayed when deployed. Change this to make it show the desired text. Also, increment the value in the *version* function call to the desired version. Remember to stick to [semver](https://semver.org/). Also, dont forget to also change the version value at the top of the file to the same number.
 
